@@ -108,11 +108,12 @@
   ],
   "convenienceFeeHistory": [
     { "startDate": "2018-06-16", "endDate": "2026-03-03", "standard": 2.19, "premium": 2.69 },
-    { "startDate": "2026-03-04", "endDate": null, "standard": 2.49, "premium": 2.99 }
+    { "startDate": "2026-03-04", "endDate": "2026-07-07", "standard": 2.49, "premium": 2.99 },
+    { "startDate": "2026-07-08", "endDate": null, "standard": 2.69, "premium": 2.99 }
   ],
   "convenienceFees": {
-    "standard": 2.49,
+    "standard": 2.69,
     "premium": 2.99,
-    "lastUpdated": "2026-04-22"
+    "lastUpdated": "2026-07-08"
   }
 }
